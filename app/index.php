@@ -1,6 +1,7 @@
 <?php
 // Enter your code here, enjoy!
 $array = array("1" => "PHP code tester Sandbox Online",
+    "I want to trigger webhook",
     "emoji" => "😀 😃 😄 😁 😆", 5 , 5 => 89009,
     "Random number" => rand(100,999),
     "PHP Version" => phpversion()
