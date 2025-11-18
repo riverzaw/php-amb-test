@@ -1,6 +1,6 @@
 This is a simple [PHP](https://php.org/) application starter
 
-## Getting Started ignore
+## Getting Started ignore 2
 
 Modify the logic of your the PHP application in the `app/index.php` file.
 
